@@ -164,7 +164,9 @@ ale-outcome-predictor/
 ├── figures/                       # rendered result figures
 ├── report/                        # metrics.json, ranked_predictions.csv, methods note
 ├── data/                          # GSM/ALEdb pulls — gitignored, not in the public repo
-└── features/                      # cached feature matrix — gitignored
+├── features/                      # cached feature matrix — gitignored
+└── release/                       # local release staging — v0.1 portfolio PDF +
+                                   #   source tarball; untracked, not shipped
 ```
 
 ## Installation
